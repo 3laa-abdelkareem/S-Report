@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+joblib
+sentence-transformers
+scikit-learn
+pydantic
+transformers
+torch
+numpy
+accelerate
+librosa
+webrtcvad-wheels
+google-generativeai
+python-multipart
